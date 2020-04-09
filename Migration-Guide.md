@@ -1,6 +1,6 @@
 ## v2.2.0 → v3.0.0
 - Removed all configuration variables from `pygameMenu.config`.
-- Removed `TextMenu`, use `Menu` and `add_text()` method
+- Removed `TextMenu`, use `Menu` and `add_label()` method instead
 - Removed from Menu class:
   - `add_option()`, please use `add_button()` instead
   - `column_weights`, use `column_max_width` instead
