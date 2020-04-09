@@ -8,18 +8,19 @@
 - Renamed multiple Menu constructor parameters:
   - `color_selected` → `selection_color`
   - `draw_select` → `selection_highlight`
-  - `draw_region_x` → `option_offset_x`
-  - `draw_region_y` → `option_offset_y`
-  - `font_color` → `option_font_color`
-  - `font_size` → `option_font_size`
+  - `draw_region_x` → `widget_offset_x`
+  - `draw_region_y` → `widget_offset_y`
+  - `font_color` → `widget_font_color`
+  - `font_size` → `widget_font_size`
   - `font_size_title` → `title_font_size`
   - `font_title` → `title_font`
   - `force_fit_text` → `column_force_fit_text`
   - `menu_color` → `menu_background_color`
   - `menu_color_title` → `title_background_color`
-  - `option_margin` → `option_margin_y`
+  - `option_margin` → `widget_margin_y`
+  - `option_shadow` → `widget_shadow`
+  - `option_shadow_offset` → `widget_shadow_offset`
+  - `option_shadow_position` → `widget_shadow_position`
   - `rect_width` → `selection_highlight_border_width`
   - `title_offsetx` → `title_offset_x`
   - `title_offsety` → `title_offset_y`
-  - `widget_alignment` → `option_alignment`
-  - `font_size_title` → `title_font_size`
