@@ -1,6 +1,25 @@
 ## v2.2.0 → v3.0.0
 - Removed all configuration variables from `pygameMenu.config`.
-- Renamed menu method `add_option()` to `add_button()`
 - Removed `TextMenu`, use `Menu` and `add_text()` method
-- Renamed multiple parameters of Menu:
-  - 
+- Removed from Menu class:
+  - `window_width` and `window_height` parameters
+  - `add_option()`, please use `add_button()` instead
+  - `column_weights`, use `column_max_width` instead
+- Renamed multiple Menu constructor parameters:
+  - `color_selected` → `selection_color`
+  - `draw_select` → `selection_highlight`
+  - `draw_region_x` → `option_offset_x`
+  - `draw_region_y` → `option_offset_y`
+  - `font_color` → `option_font_color`
+  - `font_size` → `option_font_size`
+  - `font_size_title` → `title_font_size`
+  - `font_title` → `title_font`
+  - `force_fit_text` → `column_force_fit_text`
+  - `menu_color` → `menu_background_color`
+  - `menu_color_title` → `title_background_color`
+  - `option_margin` → `option_margin_y`
+  - `rect_width` → `selection_highlight_border_width`
+  - `title_offsetx` → `title_offset_x`
+  - `title_offsety` → `title_offset_y`
+  - `widget_alignment` → `option_alignment`
+  - `font_size_title` → `title_font_size`
