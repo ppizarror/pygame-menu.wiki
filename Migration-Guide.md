@@ -1,6 +1,9 @@
 ## v2.2.0 → v3.0.0
 - Removed all configuration variables from `pygameMenu.config`.
 - Removed `TextMenu`, use `Menu` and `add_label()` method instead
+- New Menu behaviour:
+  1. `pygame-menu` do the event loop using `Menu.mainloop(surface,bgfun,disable_loop=False,fps_limit=0)`, the class controls how events and drawing process is handled.
+  2. User's application manage the event loop, using `Menu.update(events)` and `Menu.draw(surface)`.
 - Removed from Menu class:
   - `add_option()`, please use `add_button()` instead
   - `set_fps()`, use `fps_limit` from `mainloop()` instead
