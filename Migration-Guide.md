@@ -3,8 +3,11 @@
 - Removed `TextMenu`, use `Menu` and `add_label()` method instead
 - Removed from Menu class:
   - `add_option()`, please use `add_button()` instead
-  - `column_weights`, use `column_max_width` instead
-  - `window_width` and `window_height` parameters
+  - Constructor parameters:
+     - `bgfun`, now this function is required by `Menu.mainloop()`
+     - `dopause`, now user can control this behaviour using `update()` or `mainloop()`
+     - `column_weights`, use `column_max_width` instead
+     - `window_width` and `window_height` parameters
 - Renamed multiple Menu constructor parameters:
   - `color_selected` → `selection_color`
   - `draw_select` → `selection_highlight`
