@@ -7,6 +7,7 @@
      - `bgfun`, now this function is required by `Menu.mainloop()`
      - `column_weights`, use `column_max_width` instead
      - `dopause`, now user can control this behaviour using `update()` or `mainloop()`
+     - `fps`, use `fps_limit` from `mainloop` instead
      - `surface`, now pygame surface is only required by `mainloop` and `update`
      - `window_width` and `window_height` parameters
 - Renamed multiple Menu constructor parameters:
