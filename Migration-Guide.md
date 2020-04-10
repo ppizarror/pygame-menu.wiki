@@ -3,6 +3,7 @@
 - Removed `TextMenu`, use `Menu` and `add_label()` method instead
 - Removed from Menu class:
   - `add_option()`, please use `add_button()` instead
+  - `set_fps()`, use `fps_limit` from `mainloop()` instead
   - Constructor parameters:
      - `bgfun`, now this function is required by `Menu.mainloop()`
      - `column_weights`, use `column_max_width` instead
