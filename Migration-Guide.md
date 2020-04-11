@@ -33,5 +33,7 @@
   - `rect_width` → `selection_highlight_border_width`
   - `title_offsetx` → `title_offset_x`
   - `title_offsety` → `title_offset_y`
-- Renamed method parameters:
+- Renamed Menu method parameters:
+  - `element_name` and `element` from `add_button()` to `title` and `action`
+  - `values` from `add_selector()` to `items`
   - `widget_id` from add_button() to `button_id`
