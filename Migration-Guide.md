@@ -1,4 +1,4 @@
-## v2.2.0 → v3.0.0
+## v2.2.1 → v3.0.0
 - Removed all configuration variables from `pygameMenu.config`.
 - Removed `TextMenu`, use `Menu` and `add_label()` method instead
 - New Menu behaviour:
@@ -9,7 +9,6 @@
   - `set_fps()`, use `fps_limit` from `mainloop()` instead
   - Constructor parameters:
      - `bgfun`, now this function is required by `Menu.mainloop()`
-     - `column_weights`, use `column_max_width` instead
      - `dopause`, now user can control this behaviour using `update()` or `mainloop()`
      - `fps`, use `fps_limit` from `mainloop()` instead
      - `surface`, now pygame surface is only required by `mainloop()` and `update()`
