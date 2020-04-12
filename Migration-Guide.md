@@ -24,6 +24,7 @@
   - `font_size_title` → `title_font_size`
   - `font_title` → `title_font`
   - `force_fit_text` → `column_force_fit_text`
+  - `menu_alpha` → `menu_opacity`
   - `menu_color` → `menu_background_color`
   - `menu_color_title` → `title_background_color`
   - `option_margin` → `widget_margin_y`
